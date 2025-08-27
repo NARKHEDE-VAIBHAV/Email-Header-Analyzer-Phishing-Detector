@@ -1,0 +1,45 @@
+secure-login  
+signin-update  
+webmail-login  
+login-confirmation  
+securelink  
+auth-verify  
+account-reset  
+update-profile  
+email-confirmation  
+security-update  
+PayPal verification  
+Netflix billing  
+Apple ID locked  
+Microsoft account security  
+Amazon account update  
+Bank of America fraud alert  
+Google account sign-in attempt  
+Facebook security notice  
+Outlook mailbox full  
+Dropbox password reset  
+verify your account  
+update your account  
+account suspended  
+security alert  
+login to your account  
+confirm your identity  
+verify your information  
+unusual activity detected  
+account verification required  
+urgent action required  
+limited time offer  
+click here to update  
+account locked  
+login immediately  
+password expired  
+reset your password  
+payment required  
+billing problem  
+transaction declined  
+confirm your password  
+unlock your account  
+final warning  
+unauthorized login attempt  
+secure your account  
+fraud detection  
